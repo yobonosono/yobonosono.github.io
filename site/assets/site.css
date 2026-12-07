@@ -153,3 +153,79 @@ a { color: inherit; }
   .status-sub { line-height: 1.4; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition-duration: .01ms !important; } }
+
+/* Forward project */
+.project-card + .project-card { margin-top: 10px; }
+.forward-art { background: #f0f0ed; color: var(--ink); }
+.forward-art .signal-art-top span:last-child { border-color: #bbb; }
+.forward-art .signal-art-bottom { color: #666; }
+.forward-art .signal-art-bottom strong { color: var(--ink); }
+.forward-art-lines { display: grid; grid-template-columns: repeat(4,1fr); align-items: end; gap: 7px; height: 64px; border-bottom: 1px solid #ccc; }
+.forward-art-lines i { display: block; height: var(--bar); background: var(--ink); }
+.forward-art-lines i:nth-child(1) { --bar: 22px; }.forward-art-lines i:nth-child(2) { --bar: 34px; }.forward-art-lines i:nth-child(3) { --bar: 45px; }.forward-art-lines i:nth-child(4) { --bar: 55px; }
+.forward-page { min-height: 100vh; }
+.forward-wrap { width: min(980px, calc(100% - 48px)); margin: 0 auto; padding: 26px 0 55px; }
+.forward-header { display: flex; align-items: center; justify-content: space-between; padding-bottom: 19px; border-bottom: 1px solid var(--line); }
+.forward-intro { padding: 42px 0 26px; }
+.forward-intro h1 { margin: 13px 0 9px; font-size: clamp(35px, 5.3vw, 57px); letter-spacing: -.075em; line-height: 1.02; font-weight: 600; }
+.forward-intro > p:last-child { max-width: 655px; margin: 0; color: #656562; font-size: 13px; line-height: 1.65; }
+.forward-meta { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 59px; padding: 11px 15px; border: 1px solid #d2d2cf; background: var(--white); }
+.forward-meta-label { font: 9px var(--mono); color: #666; letter-spacing: .04em; }
+.forward-meta-value { margin-top: 4px; font-size: 11px; font-weight: 750; }
+.forward-toolbar { display: flex; justify-content: space-between; align-items: center; gap: 14px; margin: 23px 0 17px; }
+.platform-filters { display: flex; gap: 5px; flex-wrap: wrap; }
+.platform-filter { padding: 8px 11px; border: 1px solid transparent; background: transparent; color: #666; font-size: 10px; font-weight: 700; cursor: pointer; }
+.platform-filter.active { border-color: #ccc; background: white; color: #111; }
+.platform-filter:hover { color: #111; }
+.forward-heading { display: flex; align-items: baseline; justify-content: space-between; margin: 0 1px 10px; }
+.forward-heading h2 { margin: 0; font-size: 13px; letter-spacing: -.02em; }
+.forward-count { color: #777; font: 9px var(--mono); }
+.forward-list { display: grid; gap: 8px; }
+.progress-card { border: 1px solid #d4d4d1; background: white; padding: 16px 17px 12px; }
+.progress-top { display: grid; grid-template-columns: 1fr 90px; gap: 15px; }
+.progress-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; color: #777; font: 9px var(--mono); }
+.progress-tag { padding: 4px 6px; border: 1px solid #ddd; color: #333; }
+.progress-title { display: block; margin: 10px 0 6px; color: #111; font-size: 15px; font-weight: 750; line-height: 1.36; letter-spacing: -.03em; }
+.progress-summary { max-width: 720px; margin: 0; color: #666; font-size: 10px; line-height: 1.6; }
+.progress-caveat { max-width: 720px; margin: 7px 0 0; color: #777; font-size: 9px; line-height: 1.55; }
+.momentum-score { text-align: right; }
+.momentum-value { font: 500 26px/.95 var(--mono); letter-spacing: -.09em; }
+.momentum-word { display: block; margin-top: 6px; font: 9px var(--mono); letter-spacing: .06em; text-transform: uppercase; }
+.momentum-caption { margin-top: 3px; color: #888; font: 8px var(--mono); }
+.momentum-track { position: relative; height: 3px; margin: 13px 0 11px; background: #eee; }
+.momentum-track i { display: block; height: 3px; background: #111; }
+.progress-foot { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: 9px; border-top: 1px solid #eee; }
+.progress-coverage { color: #666; font: 9px var(--mono); line-height: 1.5; }
+.progress-coverage strong { color: #111; font-weight: 500; }
+.evidence-toggle { border: 0; background: transparent; color: #666; font: 9px var(--mono); cursor: pointer; }
+.evidence-toggle:hover { color: #111; }
+.evidence-panel { display: none; padding-top: 12px; }
+.evidence-panel.open { display: grid; gap: 11px; }
+.evidence-group { display: grid; gap: 5px; }
+.evidence-heading { color: #888; font: 8px var(--mono); letter-spacing: .05em; text-transform: uppercase; }
+.evidence-links { display: flex; flex-wrap: wrap; gap: 5px; }
+.evidence-links a { padding: 5px 6px; background: #f2f2f0; color: #555; font: 8px var(--mono); text-decoration: none; }
+.evidence-links a:hover { color: #111; text-decoration: underline; }
+.forward-method { margin-top: 12px; border: 1px solid #d4d4d1; background: #fff; }
+.forward-method summary { padding: 12px 14px; color: #555; font: 9px var(--mono); cursor: pointer; }
+.forward-method p, .forward-method ul { margin: 0; padding: 0 14px 13px; color: #666; font-size: 10px; line-height: 1.6; }
+.forward-method ul { padding-left: 30px; }
+.forward-disclaimer { max-width: 700px; margin: 18px auto 0; color: #777; font-size: 9px; line-height: 1.6; text-align: center; }
+.forward-footer { display: flex; justify-content: space-between; gap: 12px; margin-top: 28px; padding-top: 13px; border-top: 1px solid var(--line); color: #888; font: 8px var(--mono); }
+.forward-footer a { text-decoration: none; }
+.forward-empty { padding: 32px 16px; border: 1px dashed #c9c9c6; background: #fff; color: #777; font-size: 10px; text-align: center; }
+@media (max-width: 700px) {
+  .forward-wrap { width: calc(100% - 28px); padding-top: 17px; }
+  .forward-intro { padding: 32px 0 21px; }
+  .progress-card { padding: 13px 12px 10px; }
+  .progress-top { grid-template-columns: 1fr 68px; gap: 8px; }
+  .momentum-value { font-size: 22px; }
+  .progress-title { font-size: 13px; }
+  .progress-foot { align-items: flex-start; }
+}
+@media (max-width: 400px) {
+  .forward-toolbar { align-items: flex-start; flex-direction: column; }
+  .forward-meta { align-items: flex-start; flex-direction: column; }
+  .progress-top { grid-template-columns: 1fr 60px; }
+  .progress-foot { gap: 5px; flex-direction: column; }
+}

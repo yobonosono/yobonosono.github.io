@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f7f5">
+  <meta name="description" content="A source-backed watch of positive crypto platform development.">
+  <title>Forward — Positive crypto platform progress</title>
+  <link rel="stylesheet" href="../assets/site.css">
+  <script src="app.js" defer></script>
+</head>
+<body class="forward-page">
+  <main class="forward-wrap">
+    <header class="forward-header">
+      <a class="back-link" href="../"><span aria-hidden="true">←</span><span class="wordmark-mark">01/</span><span>INDEX</span></a>
+      <span class="pilot-label">PROJECT 02 · POSITIVE PLATFORM DEVELOPMENT</span>
+    </header>
+
+    <section class="forward-intro">
+      <p class="eyebrow"><span class="eyebrow-line"></span> Open source · protocol · security</p>
+      <h1>Progress that<br>moves platforms forward.</h1>
+      <p>Source-backed upgrades, research and engineering work that could strengthen crypto networks. Each item says what is live, what is still being built, and how broadly the work is being covered.</p>
+    </section>
+
+    <section class="forward-meta" aria-label="Snapshot status">
+      <div><div class="forward-meta-label">RESEARCH SNAPSHOT</div><div class="forward-meta-value" id="snapshot-date">Loading sources…</div></div>
+      <div><div class="forward-meta-label">PLATFORMS TRACKED</div><div class="forward-meta-value" id="platform-count">—</div></div>
+    </section>
+
+    <div class="forward-toolbar">
+      <div class="platform-filters" role="group" aria-label="Filter by platform" id="platform-filters">
+        <button class="platform-filter active" type="button" data-platform="all" aria-pressed="true">All platforms</button>
+      </div>
+      <label class="visually-hidden" for="forward-sort">Sort developments</label>
+      <select class="sort-control" id="forward-sort">
+        <option value="newest">Newest first</option>
+        <option value="score">Highest score</option>
+      </select>
+    </div>
+
+    <section aria-labelledby="forward-heading-title">
+      <div class="forward-heading">
+        <h2 id="forward-heading-title">Latest positive developments</h2>
+        <span class="forward-count" id="forward-count">—</span>
+      </div>
+      <div class="forward-list" id="forward-list" aria-live="polite">
+        <div class="forward-empty">Loading the latest reviewed snapshot…</div>
+      </div>
+    </section>
+
+    <details class="forward-method">
+      <summary>How the momentum score works</summary>
+      <p>The 0–100 score is a progress-and-coverage signal, not a token-price signal. It rewards shipped work more than proposals, and counts distinct independent publishers rather than repeating syndications.</p>
+      <ul>
+        <li>Stage: mainnet feature 50; testnet or working prototype 38; research recommendation 26; draft proposal 20.</li>
+        <li>Evidence: +15 for a first-party source and +10 when a public code or proposal artifact is linked.</li>
+        <li>Coverage: +4 for each independent publisher, capped at 20.</li>
+        <li>Freshness: starts at 15 and fades by about one point every two days.</li>
+      </ul>
+      <p>Scores recalculate as stories age. Publisher counts change when new independent coverage is verified and added to the snapshot. A draft, prototype or target date is never presented as a shipped network upgrade.</p>
+    </details>
+
+    <p class="forward-disclaimer">Positive developments only, selected for technical progress and public evidence. A strong score means momentum and corroboration; it is not an investment recommendation or a forecast of price movement.</p>
+
+    <footer class="forward-footer">
+      <span>02 / FORWARD</span>
+      <span>Curated snapshot · sources linked on every item</span>
+      <a href="../">Back to projects ↑</a>
+    </footer>
+  </main>
+</body>
+</html>

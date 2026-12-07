@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f7f5">
+  <meta name="description" content="A clear view of news that could move crypto, with a transparent coverage score.">
+  <title>Signal — Crypto impact pilot</title>
+  <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body class="signal-page">
+  <main class="signal-wrap">
+    <header class="signal-header">
+      <a class="back-link" href="../"><span aria-hidden="true">←</span> INDEX/01</a>
+      <span class="pilot-label">Project 01 · Pilot</span>
+    </header>
+
+    <section class="signal-intro">
+      <p class="eyebrow"><span class="eyebrow-line"></span> Crypto news, with context</p>
+      <h1>What could move crypto?</h1>
+      <p>One concise feed for consequential crypto and macro stories. Scores combine event type, story direction, independent outlet pickup, and freshness.</p>
+    </section>
+
+    <section class="status-strip" aria-live="polite">
+      <div class="status-copy">
+        <span class="status-dot" id="status-dot" aria-hidden="true"></span>
+        <div><div class="status-title" id="status-title">Loading the latest snapshot</div><div class="status-sub" id="status-sub">Checking the published feed…</div></div>
+      </div>
+      <button class="plain-button" id="source-toggle" type="button" aria-expanded="false">Sources <span aria-hidden="true">＋</span></button>
+    </section>
+    <section class="source-panel" id="source-panel" aria-label="Source status"></section>
+
+    <div class="feed-toolbar">
+      <div class="filters" role="group" aria-label="Filter stories">
+        <button class="filter-button active" data-filter="all" type="button">All signals</button>
+        <button class="filter-button" data-filter="bullish" type="button">Positive</button>
+        <button class="filter-button" data-filter="bearish" type="button">Negative</button>
+      </div>
+      <label class="sort-label"><span class="visually-hidden">Sort stories</span><select class="sort-control" id="sort"><option value="recent">Newest first</option><option value="impact">Highest impact</option></select></label>
+    </div>
+
+    <div class="error-state" id="error-state" role="status"></div>
+    <div class="feed-heading"><h2>Latest signals</h2><span class="feed-count" id="feed-count">Loading…</span></div>
+    <section class="cards" id="cards" aria-live="polite" aria-busy="true">
+      <div class="empty-state"><strong>Getting the latest snapshot</strong><span>Stories will appear here when the feed is ready.</span></div>
+    </section>
+    <p class="signal-disclaimer">Scores are a transparent pilot heuristic, not a price forecast. They can shift as independent outlets cover a story and fade as it ages. The public feed refreshes about every five minutes; scheduled updates may be delayed.</p>
+    <footer class="signal-footer"><span>INDEX/01 · SIGNAL</span><a class="back-link" href="../">Back to projects ↑</a></footer>
+  </main>
+
+  <script>
+    const state = { stories: [], filter: "all", sort: "recent" };
+    const byId = (id) => document.getElementById(id);
+    const escapeHtml = (value) => String(value ?? "").replace(/[&<>"']/g, (char) => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[char]));
+    const safeUrl = (value) => /^https?:\/\//i.test(value || "") ? value : "#";
+
+    function timeAgo(value) {
+      const age = (Date.now() - new Date(value).getTime()) / 60000;
+      if (!Number.isFinite(age)) return "recent";
+      if (age < 60) return `${Math.max(1, Math.round(age))}m ago`;
+      if (age < 1440) return `${Math.round(age / 60)}h ago`;
+      return `${Math.round(age / 1440)}d ago`;
+    }
+
+    function renderSources(sources) {
+      const entries = Object.entries(sources || {});
+      byId("source-panel").innerHTML = entries.length ? entries.map(([name, item]) =>
+        `<div class="source-item ${item.ok ? "good" : ""}"><span>${escapeHtml(name)} · ${item.ok ? `${escapeHtml(item.count)} items checked` : `Unavailable · ${escapeHtml(item.message || "no response")}`}</span></div>`
+      ).join("") : `<div class="source-item"><span>Source checks will appear after the first update.</span></div>`;
+    }
+
+    function storyCard(story) {
+      const score = Number(story.score) || 0;
+      const direction = score >= 0 ? "bullish" : "bearish";
+      const absoluteScore = Math.abs(score);
+      const sign = score >= 0 ? "+" : "−";
+      const outlets = Array.isArray(story.outlets) ? story.outlets : [];
+      const outletNames = outlets.length > 4 ? `${outlets.slice(0, 4).join(", ")} + ${outlets.length - 4} more` : outlets.join(", ");
+      const assets = (story.assets || []).map((asset) => `<span class="asset-tag">${escapeHtml(asset)}</span>`).join("");
+      const details = (story.score_inputs || []).map((input) => `<span class="detail-chip">${escapeHtml(input)}</span>`).join("");
+      const summary = story.summary ? `<p class="story-summary">${escapeHtml(story.summary)}</p>` : "";
+      const link = escapeHtml(safeUrl(story.url));
+      return `<article class="story-card">
+        <div class="story-top">
+          <div>
+            <div class="story-meta"><span class="story-category">${escapeHtml(story.category || "Crypto news")}</span>${assets}<span>${escapeHtml(timeAgo(story.published))}</span></div>
+            <a class="story-title" href="${link}" target="_blank" rel="noopener noreferrer">${escapeHtml(story.title)}</a>
+            ${summary}
+          </div>
+          <div class="story-score" aria-label="${direction === "bullish" ? "Positive" : "Negative"} impact score ${absoluteScore} out of 100">
+            <div class="score-value">${sign}${absoluteScore}</div><span class="score-word">${direction === "bullish" ? "↑ Positive" : "↓ Negative"}</span><div class="score-caption">impact score</div>
+          </div>
+        </div>
+        <div class="score-track"><div class="score-fill ${direction}" style="width:${Math.min(50, absoluteScore / 2)}%"></div></div>
+        <div class="story-foot"><div class="story-outlets"><strong>${outlets.length} independent outlet${outlets.length === 1 ? "" : "s"}</strong>${outletNames ? ` · ${escapeHtml(outletNames)}` : ""}</div><button class="story-detail-toggle" type="button" aria-expanded="false">Score details ＋</button></div>
+        <div class="story-details">${details}</div>
+      </article>`;
+    }
+
+    function render() {
+      let stories = [...state.stories];
+      if (state.filter !== "all") stories = stories.filter((story) => story.direction === state.filter);
+      if (state.sort === "recent") stories.sort((a, b) => new Date(b.published) - new Date(a.published));
+      else stories.sort((a, b) => Math.abs(b.score) - Math.abs(a.score));
+      byId("feed-count").textContent = `${stories.length} signal${stories.length === 1 ? "" : "s"}`;
+      byId("cards").setAttribute("aria-busy", "false");
+      byId("cards").innerHTML = stories.length ? stories.map(storyCard).join("") : `<div class="empty-state"><strong>No matching signals yet</strong><span>Try another filter or check back after the next feed update.</span></div>`;
+      document.querySelectorAll(".story-detail-toggle").forEach((button) => button.addEventListener("click", () => {
+        const panel = button.closest(".story-card").querySelector(".story-details");
+        const open = panel.classList.toggle("open");
+        button.setAttribute("aria-expanded", String(open));
+        button.textContent = `Score details ${open ? "−" : "＋"}`;
+      }));
+    }
+
+    function displayTime(value) {
+      const date = new Date(value);
+      return Number.isNaN(date.getTime()) ? "time unavailable" : date.toLocaleString([], { dateStyle: "medium", timeStyle: "short" });
+    }
+
+    async function refresh() {
+      try {
+        const response = await fetch(`../data/news.json?t=${Date.now()}`, { cache: "no-store" });
+        if (!response.ok) throw new Error(`Feed request returned ${response.status}.`);
+        const data = await response.json();
+        state.stories = Array.isArray(data.stories) ? data.stories : [];
+        renderSources(data.status);
+        const checks = Object.values(data.status || {});
+        const healthy = checks.filter((source) => source.ok).length;
+        const ageMinutes = data.updated_at ? (Date.now() - new Date(data.updated_at).getTime()) / 60000 : Infinity;
+        const stale = ageMinutes > 12;
+        byId("status-dot").className = `status-dot ${stale ? "stale" : checks.length && healthy ? "good" : ""}`;
+        byId("status-title").textContent = stale ? "Feed update is running late" : `${healthy} of ${checks.length || 6} sources responded`;
+        byId("status-sub").textContent = data.updated_at ? `Last refreshed ${displayTime(data.updated_at)} · about every 5 minutes` : "Waiting for the first published refresh.";
+        const failed = checks.length - healthy;
+        const error = byId("error-state");
+        if (stale) {
+          error.textContent = "This snapshot is more than 12 minutes old. GitHub's scheduled refresh can be delayed; the feed will update when the next run completes.";
+          error.classList.add("show");
+        } else if (failed) {
+          error.textContent = `${failed} source${failed === 1 ? " is" : "s are"} unavailable in the latest check. Available sources are still contributing stories.`;
+          error.classList.add("show");
+        } else error.classList.remove("show");
+        render();
+      } catch (error) {
+        byId("status-title").textContent = "Feed snapshot is not available";
+        byId("status-sub").textContent = "Try refreshing the page in a moment.";
+        byId("status-dot").className = "status-dot stale";
+        byId("error-state").textContent = error.message;
+        byId("error-state").classList.add("show");
+        byId("cards").setAttribute("aria-busy", "false");
+      }
+    }
+
+    document.querySelectorAll(".filter-button").forEach((button) => button.addEventListener("click", () => {
+      document.querySelectorAll(".filter-button").forEach((item) => item.classList.remove("active"));
+      button.classList.add("active");
+      state.filter = button.dataset.filter;
+      render();
+    }));
+    byId("sort").addEventListener("change", (event) => { state.sort = event.target.value; render(); });
+    byId("source-toggle").addEventListener("click", () => {
+      const panel = byId("source-panel");
+      const open = panel.classList.toggle("open");
+      byId("source-toggle").setAttribute("aria-expanded", String(open));
+      byId("source-toggle").innerHTML = `Sources <span aria-hidden="true">${open ? "−" : "＋"}</span>`;
+    });
+    refresh();
+    window.setInterval(refresh, 60000);
+  </script>
+</body>
+</html>

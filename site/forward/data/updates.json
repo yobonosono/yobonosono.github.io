@@ -1,0 +1,92 @@
+{
+  "reviewed_at": "2026-12-07T00:00:00Z",
+  "items": [
+    {
+      "platform": "Solana",
+      "assets": ["SOL", "wallets"],
+      "stage": "prototype",
+      "stage_points": 38,
+      "stage_label": "Test cluster · target set",
+      "published_at": "2026-12-03T12:00:00Z",
+      "title": "Solana sets a March 2027 target for post-quantum asset security",
+      "summary": "Core developers are targeting March 31, 2027 for a mainnet recovery-key path. The Foundation says post-quantum signatures have run in a test cluster since October, reaching 18,500 transactions per second.",
+      "caveat": "This is a target, not a live mainnet feature. Solana says assets are safe against known attacks today and holders do not need to act now.",
+      "primary_sources": [
+        {"label":"Solana Foundation · Dec 3", "url":"https://solana.com/news/solana-is-going-post-quantum"}
+      ],
+      "code_sources": [
+        {"label":"Falcon 512 for Solana", "url":"https://github.com/blueshift-gg/solana-falcon512"}
+      ],
+      "coverage": [
+        {"publisher":"Crypto.news", "label":"Crypto.news", "url":"https://crypto.news/solana-post-quantum-asset-protection-march-2027/"},
+        {"publisher":"CoinMarketCap", "label":"CoinMarketCap Academy", "url":"https://coinmarketcap.com/academy/article/solana-post-quantum-asset-security-march-2027"},
+        {"publisher":"NewsBTC", "label":"NewsBTC", "url":"https://www.newsbtc.com/altcoin-news/solana-quantum-security-march-2027/"}
+      ]
+    },
+    {
+      "platform": "Ethereum",
+      "assets": ["ETH", "validators"],
+      "stage": "research",
+      "stage_points": 26,
+      "stage_label": "Research recommendation",
+      "published_at": "2026-11-24T12:00:00Z",
+      "title": "Ethereum researchers recommend Keccak-256 for post-quantum cryptography",
+      "summary": "The Ethereum Foundation's PQAI research series recommends building hash-based cryptography around Keccak-256, a hash already used across Ethereum. Open work on leanVM explores proof aggregation for larger post-quantum signatures.",
+      "caveat": "This is a research direction, not a deployed account-signature or consensus upgrade. The linked leanVM repository says it is still work in progress and not production ready.",
+      "primary_sources": [
+        {"label":"Ethereum Foundation · PQAI #1", "url":"https://blog.ethereum.org/2026/11/24/pqai-1"},
+        {"label":"Ethereum Foundation · PQAI overview", "url":"https://blog.ethereum.org/2026/11/23/pqai-0"}
+      ],
+      "code_sources": [
+        {"label":"leanVM research code", "url":"https://github.com/leanEthereum/leanVM"}
+      ],
+      "coverage": [
+        {"publisher":"The Block", "label":"The Block", "url":"https://www.theblock.co/news/ecosystems/2026-11-25-ethereum-foundation-researchers-pick-one-hash-to-rule-them-all-for-post-quantum-upgrade-446125"},
+        {"publisher":"Crypto.news", "label":"Crypto.news", "url":"https://crypto.news/ethereum-foundation-keccak-256-post-quantum-security/"}
+      ]
+    },
+    {
+      "platform": "Bitcoin",
+      "assets": ["BTC", "wallets"],
+      "stage": "prototype",
+      "stage_points": 38,
+      "stage_label": "Open research prototype",
+      "published_at": "2026-12-01T12:00:00Z",
+      "title": "Open-source PQB demonstrates quantum-resistant Bitcoin outputs",
+      "summary": "Fireblocks published PQB, a research format and codebase for creating and spending post-quantum Bitcoin outputs under today's consensus rules. The team says it demonstrated the approach on mainnet.",
+      "caveat": "PQB is a research project, not a Bitcoin Core release or an adopted network standard. Separately, BIP 361 remains a draft proposal.",
+      "primary_sources": [
+        {"label":"Fireblocks · PQB launch", "url":"https://www.fireblocks.com/blog/post-quantum-bitcoin-pqb-launch"}
+      ],
+      "code_sources": [
+        {"label":"PQB source and research", "url":"https://github.com/fireblocks-labs/pqb"},
+        {"label":"Bitcoin BIP 361 · draft", "url":"https://github.com/bitcoin/bips/blob/master/bip-0361.mediawiki"}
+      ],
+      "coverage": [
+        {"publisher":"The Block", "label":"The Block", "url":"https://www.theblock.co/news/web3/2026-12-01-fireblocks-quantum-safe-bitcoin-transactions-cheap-as-coffee-446110"},
+        {"publisher":"Crypto.news", "label":"Crypto.news", "url":"https://crypto.news/bitcoin-gets-new-protection-against-quantum-attacks-with-fireblocks-launch/"}
+      ]
+    },
+    {
+      "platform": "Algorand",
+      "assets": ["ALGO", "accounts"],
+      "stage": "mainnet",
+      "stage_points": 50,
+      "stage_label": "Mainnet · live",
+      "published_at": "2026-12-03T12:00:00Z",
+      "title": "Algorand reports native post-quantum accounts live on mainnet",
+      "summary": "The Foundation says quantum-resistant transactions and native post-quantum accounts are live. A Q3 report records 1,800 such accounts and 1.24 million transactions during the first 19 days after launch.",
+      "caveat": "The adoption figures cover a partial 19-day window and are reported in ecosystem materials; they are an early usage indicator, not a full-quarter total.",
+      "primary_sources": [
+        {"label":"Algorand Foundation · Dec 3", "url":"https://algorand.co/blog/algorand-2.0-post-quantum-security-for-the-entire-digital-economy"},
+        {"label":"Algorand PQ roadmap", "url":"https://algorand.co/blog/algorand-post-quantum-cryptography-roadmap"}
+      ],
+      "code_sources": [
+        {"label":"go-algorand source and releases", "url":"https://github.com/algorand/go-algorand/releases"}
+      ],
+      "coverage": [
+        {"publisher":"Blockworks", "label":"Blockworks Intel · Q3 report", "url":"https://app.blockworks.com/report/algorand-token-holder-report-q3-2026"}
+      ]
+    }
+  ]
+}

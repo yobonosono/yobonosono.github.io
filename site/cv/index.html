@@ -1,182 +1,99 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CV & Portfolio</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-            background-color: #ffffff;
-            color: #000000;
-            line-height: 1.6;
-            font-size: 16px;
-        }
-
-        .container {
-            max-width: 900px;
-            margin: 0 auto;
-            padding: 2rem 1.5rem;
-        }
-
-        header {
-            text-align: center;
-            border-bottom: 2px solid #000000;
-            padding-bottom: 1rem;
-            margin-bottom: 2rem;
-        }
-
-        h1 {
-            font-size: 2.5rem;
-            margin-bottom: 0.5rem;
-        }
-
-        .subtitle {
-            font-size: 1.1rem;
-            color: #666;
-        }
-
-        section {
-            margin-bottom: 3rem;
-        }
-
-        h2 {
-            font-size: 1.5rem;
-            border-bottom: 1px solid #000000;
-            padding-bottom: 0.5rem;
-            margin-bottom: 1rem;
-        }
-
-        .profile {
-            max-width: 600px;
-        }
-
-        .experience-item, .project-item {
-            margin-bottom: 2rem;
-        }
-
-        .experience-title, .project-title {
-            font-weight: bold;
-            font-size: 1.1rem;
-        }
-
-        .skills-list {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 0.5rem;
-        }
-
-        .skill-tag {
-            background-color: #000000;
-            color: #ffffff;
-            padding: 0.3rem 0.8rem;
-            border-radius: 4px;
-            font-size: 0.9rem;
-        }
-
-        .contact-links {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 1rem;
-            list-style: none;
-        }
-
-        .contact-link {
-            text-decoration: none;
-            color: #000000;
-        }
-
-        .contact-link:hover {
-            text-decoration: underline;
-        }
-
-        footer {
-            text-align: center;
-            padding-top: 2rem;
-            border-top: 1px solid #000000;
-            margin-top: 3rem;
-            font-size: 0.9rem;
-        }
-
-        @media (max-width: 640px) {
-            .container {
-                padding: 1.5rem 1rem;
-            }
-
-            h1 {
-                font-size: 2rem;
-            }
-
-            section {
-                margin-bottom: 2rem;
-            }
-
-            .contact-links {
-                flex-direction: column;
-            }
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f7f5">
+  <meta name="description" content="A private-detail-free CV and portfolio template.">
+  <title>CV &amp; Portfolio — INDEX/01</title>
+  <link rel="stylesheet" href="../assets/site.css">
 </head>
-<body>
-    <div class="container">
-        <header>
-            <h1>[Your Name]</h1>
-            <p class="subtitle">[Your Title/Role] | [Location]</p>
-        </header>
+<body class="cv-page">
+  <div class="page-wrap">
+    <header class="site-header">
+      <a class="wordmark" href="../" aria-label="Index home"><span class="wordmark-mark">01/</span><span>INDEX</span></a>
+      <nav aria-label="Main navigation">
+        <a href="../#projects">Projects</a>
+        <a href="../signal/">Signal</a>
+        <a href="../forward/">Forward</a>
+        <a href="./" aria-current="page">CV &amp; Portfolio</a>
+        <a href="../about/">About</a>
+      </nav>
+    </header>
 
-        <section class="profile">
-            <h2>Profile</h2>
-            <p>[Brief professional summary. Describe your background, key skills, and career focus.]</p>
+    <main class="cv-main">
+      <section class="cv-hero">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span> 03 / PROFESSIONAL WORK</p>
+          <h1>CV &amp; Portfolio</h1>
+          <p class="cv-lead">A simple structure for professional experience and selected work. Personal details are left out until they are ready to be added.</p>
+        </div>
+        <div class="cv-status">TEMPLATE PAGE<br>PERSONAL DETAILS OMITTED</div>
+      </section>
+
+      <div class="cv-grid">
+        <section class="cv-card" aria-labelledby="profile-heading">
+          <p class="eyebrow">01 / INTRODUCTION</p>
+          <h2 id="profile-heading">Profile</h2>
+          <p>Add a short professional introduction here when ready.</p>
         </section>
 
-        <section class="experience">
-            <h2>Experience</h2>
-            <div class="experience-item">
-                <div class="experience-title">[Job Title] — [Company Name]</div>
-                <div class="date-range">[Start Date] — [End Date]</div>
-                <ul>
-                    <li>[Key achievement or responsibility 1]</li>
-                    <li>[Key achievement or responsibility 2]</li>
-                </ul>
+        <section class="cv-card" aria-labelledby="experience-heading">
+          <p class="eyebrow">02 / EXPERIENCE</p>
+          <h2 id="experience-heading">Experience</h2>
+          <div class="cv-entries">
+            <div class="cv-entry">
+              <strong>[Role] · [Organisation]</strong>
+              <p>[Dates] · Add a brief description of the work.</p>
             </div>
-        </section>
-
-        <section class="projects">
-            <h2>Projects</h2>
-            <div class="project-item">
-                <div class="project-title">[Project Name]</div>
-                <p>[Brief description of the project and its purpose.]</p>
+            <div class="cv-entry">
+              <strong>[Previous role] · [Organisation]</strong>
+              <p>[Dates] · Add a relevant responsibility or result.</p>
             </div>
+          </div>
         </section>
 
-        <section class="skills">
-            <h2>Skills</h2>
-            <div class="skills-list">
-                <span class="skill-tag">[Skill 1]</span>
-                <span class="skill-tag">[Skill 2]</span>
-                <span class="skill-tag">[Skill 3]</span>
-                <span class="skill-tag">[Skill 4]</span>
-            </div>
+        <section class="cv-card cv-card-wide" aria-labelledby="projects-heading">
+          <p class="eyebrow">03 / SELECTED WORK</p>
+          <h2 id="projects-heading">Projects</h2>
+          <div class="cv-project-links">
+            <a class="cv-project-link" href="../signal/">
+              <strong>Signal</strong>
+              <span>Crypto news impact pilot · Open project ↗</span>
+            </a>
+            <a class="cv-project-link" href="../forward/">
+              <strong>Forward</strong>
+              <span>Crypto platform development watch · Open project ↗</span>
+            </a>
+          </div>
         </section>
 
-        <section class="contact">
-            <h2>Contact</h2>
-            <ul class="contact-links">
-                <li><a href="mailto:[email]">[email]</a></li>
-                <li><a href="https://linkedin.com/in/[username]">LinkedIn</a></li>
-                <li><a href="https://github.com/username">GitHub</a></li>
-            </ul>
+        <section class="cv-card" aria-labelledby="skills-heading">
+          <p class="eyebrow">04 / CAPABILITIES</p>
+          <h2 id="skills-heading">Skills</h2>
+          <div class="cv-skills" aria-label="Skill placeholders">
+            <span class="cv-skill">[Skill]</span>
+            <span class="cv-skill">[Skill]</span>
+            <span class="cv-skill">[Skill]</span>
+            <span class="cv-skill">[Skill]</span>
+          </div>
         </section>
 
-        <footer>
-            <p>&copy; [Year] [Your Name]. All rights reserved.</p>
-        </footer>
-    </div>
+        <section class="cv-card" aria-labelledby="contact-heading">
+          <p class="eyebrow">05 / CONTACT</p>
+          <h2 id="contact-heading">Contact</h2>
+          <p class="cv-contact-note">A public contact method can be added here when ready.</p>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <a class="wordmark footer-mark" href="../"><span class="wordmark-mark">01/</span><span>INDEX</span></a>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="../#projects">Projects</a><a href="../signal/">Signal</a><a href="../forward/">Forward</a><a href="./" aria-current="page">CV &amp; Portfolio</a><a href="../about/">About</a>
+      </nav>
+      <span>EST. 2026</span>
+    </footer>
+  </div>
 </body>
 </html>

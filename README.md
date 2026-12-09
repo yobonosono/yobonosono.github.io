@@ -32,3 +32,5 @@ Add its page under `site/`, then add a card to `site/index.html`. Keep links rel
 ## Local preview
 
 Open `site/index.html` directly to preview the project index. The Signal page expects `site/data/news.json`; to refresh it locally, run `ruby scripts/build_feed.rb` from this folder. The live RSS fetch needs network access. Forward reads its reviewed entries from `site/forward/data/updates.json`.
+
+Local AI pilot test.

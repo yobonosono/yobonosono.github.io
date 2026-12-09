@@ -4,5 +4,5 @@
 
 - [ ] In site/index.html, link the CV & Portfolio card to NEW: site/cv/index.html and create a responsive page with placeholder sections for profile, experience, projects, skills, and contact. Match the existing black-and-white style. Do not invent personal details.
 
-- [ ] NEW: site/cv/index.html Create a standalone, responsive black-and-white CV and portfolio page with placeholder sections for profile, experience, projects, skills, and contact. Do not invent personal details.
+- [x] NEW: site/cv/index.html Create a standalone, responsive black-and-white CV and portfolio page with placeholder sections for profile, experience, projects, skills, and contact. Do not invent personal details.
 - [ ] In site/index.html, change the CV & Portfolio card into a link to cv/.

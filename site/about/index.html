@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f7f5">
+  <meta name="description" content="About INDEX/01 and the projects in its collection.">
+  <title>About — INDEX/01</title>
+  <link rel="stylesheet" href="../assets/site.css">
+  <style>
+    .about-main { padding: 68px 0 78px; }
+    .about-hero { padding: 0 0 38px; border-bottom: 1px solid var(--line); }
+    .about-hero h1 { max-width: 760px; margin: 18px 0 15px; font-size: clamp(42px, 7vw, 76px); line-height: 1; letter-spacing: -.075em; font-weight: 600; }
+    .about-hero h1 span { color: #777; }
+    .about-lead { max-width: 610px; margin: 0; color: #61615f; font-size: 15px; line-height: 1.75; }
+    .about-section { padding-top: 37px; }
+    .about-section > h2 { margin: 0 0 18px; font-size: 22px; letter-spacing: -.05em; }
+    .about-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+    .about-item { min-height: 190px; padding: 19px; border: 1px solid #d4d4d1; background: var(--white); }
+    .about-item .eyebrow { font-size: 9px; }
+    .about-item h3 { margin: 25px 0 9px; font-size: 23px; letter-spacing: -.06em; }
+    .about-item p { margin: 0; color: #646461; font-size: 12px; line-height: 1.7; }
+    .privacy-note { display: grid; grid-template-columns: 54px 1fr; gap: 18px; margin-top: 18px; padding: 20px 24px; border: 1px solid var(--line); color: #666; }
+    .privacy-note span { color: #888; font: 10px var(--mono); }
+    .privacy-note p { max-width: 650px; margin: 0; font-size: 11px; line-height: 1.7; }
+    .about-footer { margin-top: 30px; }
+    @media (max-width: 700px) {
+      .about-main { padding: 48px 0 55px; }
+      .about-hero { padding-bottom: 29px; }
+      .about-grid { grid-template-columns: 1fr; }
+      .about-item { min-height: 0; }
+      .about-item h3 { margin-top: 18px; }
+      .privacy-note { grid-template-columns: 29px 1fr; gap: 9px; padding: 17px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-wrap">
+    <header class="site-header">
+      <a class="wordmark" href="../" aria-label="Index home"><span class="wordmark-mark">01/</span><span>INDEX</span></a>
+      <nav aria-label="Main navigation">
+        <a href="../#projects">Projects</a>
+        <a href="./" aria-current="page">About</a>
+      </nav>
+    </header>
+
+    <main class="about-main">
+      <section class="about-hero">
+        <p class="eyebrow"><span class="eyebrow-line"></span> ABOUT / INDEX 01</p>
+        <h1>A home for <span>focused projects.</span></h1>
+        <p class="about-lead">INDEX/01 is a small public collection of useful projects. Each one has a clear purpose, simple presentation, and room to grow.</p>
+      </section>
+
+      <section class="about-section" aria-labelledby="collection-title">
+        <h2 id="collection-title">What you’ll find here</h2>
+        <div class="about-grid">
+          <article class="about-item">
+            <p class="eyebrow">01 / CRYPTO NEWS</p>
+            <h3>Signal</h3>
+            <p>A feed of news that may affect crypto networks and markets, with scores shaped by event type and independent coverage.</p>
+          </article>
+          <article class="about-item">
+            <p class="eyebrow">02 / PLATFORM PROGRESS</p>
+            <h3>Forward</h3>
+            <p>A source-linked view of positive crypto development, from open-source work and proposals to upgrades that have shipped.</p>
+          </article>
+          <article class="about-item">
+            <p class="eyebrow">03 / PROFESSIONAL WORK</p>
+            <h3>CV & Portfolio</h3>
+            <p>A simple page structure for experience, selected projects, skills, and contact details. It currently contains placeholders.</p>
+          </article>
+        </div>
+        <aside class="privacy-note">
+          <span>NOTE—</span>
+          <p>This page describes the projects in the collection. It does not include personal details; any professional information can be added deliberately later.</p>
+        </aside>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="wordmark footer-mark" href="../"><span class="wordmark-mark">01/</span><span>INDEX</span></a>
+      <span>A work in progress, by design.</span>
+      <span>EST. 2026</span>
+    </footer>
+  </div>
+</body>
+</html>

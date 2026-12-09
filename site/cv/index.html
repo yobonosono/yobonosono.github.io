@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV & Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background-color: #ffffff;
+            color: #000000;
+            line-height: 1.6;
+            font-size: 16px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem 1.5rem;
+        }
+
+        header {
+            text-align: center;
+            border-bottom: 2px solid #000000;
+            padding-bottom: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .subtitle {
+            font-size: 1.1rem;
+            color: #666;
+        }
+
+        section {
+            margin-bottom: 3rem;
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            border-bottom: 1px solid #000000;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .profile {
+            max-width: 600px;
+        }
+
+        .experience-item, .project-item {
+            margin-bottom: 2rem;
+        }
+
+        .experience-title, .project-title {
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+
+        .skills-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .skill-tag {
+            background-color: #000000;
+            color: #ffffff;
+            padding: 0.3rem 0.8rem;
+            border-radius: 4px;
+            font-size: 0.9rem;
+        }
+
+        .contact-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            list-style: none;
+        }
+
+        .contact-link {
+            text-decoration: none;
+            color: #000000;
+        }
+
+        .contact-link:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid #000000;
+            margin-top: 3rem;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 640px) {
+            .container {
+                padding: 1.5rem 1rem;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+
+            section {
+                margin-bottom: 2rem;
+            }
+
+            .contact-links {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>[Your Name]</h1>
+            <p class="subtitle">[Your Title/Role] | [Location]</p>
+        </header>
+
+        <section class="profile">
+            <h2>Profile</h2>
+            <p>[Brief professional summary. Describe your background, key skills, and career focus.]</p>
+        </section>
+
+        <section class="experience">
+            <h2>Experience</h2>
+            <div class="experience-item">
+                <div class="experience-title">[Job Title] — [Company Name]</div>
+                <div class="date-range">[Start Date] — [End Date]</div>
+                <ul>
+                    <li>[Key achievement or responsibility 1]</li>
+                    <li>[Key achievement or responsibility 2]</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="projects">
+            <h2>Projects</h2>
+            <div class="project-item">
+                <div class="project-title">[Project Name]</div>
+                <p>[Brief description of the project and its purpose.]</p>
+            </div>
+        </section>
+
+        <section class="skills">
+            <h2>Skills</h2>
+            <div class="skills-list">
+                <span class="skill-tag">[Skill 1]</span>
+                <span class="skill-tag">[Skill 2]</span>
+                <span class="skill-tag">[Skill 3]</span>
+                <span class="skill-tag">[Skill 4]</span>
+            </div>
+        </section>
+
+        <section class="contact">
+            <h2>Contact</h2>
+            <ul class="contact-links">
+                <li><a href="mailto:[email]">[email]</a></li>
+                <li><a href="https://linkedin.com/in/[username]">LinkedIn</a></li>
+                <li><a href="https://github.com/username">GitHub</a></li>
+            </ul>
+        </section>
+
+        <footer>
+            <p>&copy; [Year] [Your Name]. All rights reserved.</p>
+        </footer>
+    </div>
+</body>
+</html>

@@ -1,1 +1,1 @@
-- [ ] In README.md, add the sentence "Local AI pilot test." at the end.
+- [x] In README.md, add the sentence "Local AI pilot test." at the end.

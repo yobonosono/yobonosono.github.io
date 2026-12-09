@@ -1,2 +1,3 @@
 - [x] In README.md, add the sentence "Local AI pilot test." at the end.
 - [x] In README.md, remove the sentence "Local AI pilot test."
+- [ ] In site/index.html, add a third non-clickable card titled "CV & Portfolio" with a "Coming soon" label. Update the project count and collection note to match, using the existing card style.

@@ -7,6 +7,10 @@ A monochrome, mobile-friendly project index with four projects:
 - **CV & Portfolio** is a personal-work template with placeholders for experience, selected projects, skills, and contact details.
 - **Bulb Project** is an interactive reminder prototype. Tasks are saved in the browser; email reminders and nearby check-ins are simulated.
 
+## Copyright and reuse
+
+Original project text, design, and code are © 2026 Yobonosono. All rights reserved. No general licence to copy, adapt, redistribute, or use those materials is granted. Public access on GitHub still permits viewing and forking within GitHub under its [Terms of Service](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service); no broader reuse permission is offered. See the website’s [Rights & disclaimers](https://yobonosono.github.io/rights/) page.
+
 ## Publish on GitHub Pages
 
 This project is ready to publish from a public GitHub repository. The included GitHub Actions workflow builds the static site, refreshes Signal, and publishes the site to GitHub Pages.

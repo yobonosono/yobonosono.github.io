@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Explore Bulb Project, an interactive browser-based reminder prototype with simulated email and check-in reminders."><title>Bulb Project · Bhool Na Jaana</title><style>:root{--ink:#173b32;--light:#f8f8ef;--mint:#dce9d1;--yellow:#f7df75;--line:#cad6bd}*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--light);font:1rem/1.55 system-ui,sans-serif}a{color:inherit}button,input,select{font:inherit}button,summary{cursor:pointer}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}.bar{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{text-decoration:none;font-weight:800;white-space:nowrap}.brand span{display:inline-grid;place-items:center;width:32px;height:32px;margin-right:5px;background:var(--yellow);border-radius:50%;font-size:1.2rem}nav{display:flex;align-items:center;gap:22px}nav a{text-decoration:none;font-weight:650}.pill,.button{display:inline-block;text-decoration:none;background:var(--ink);color:white;border:1px solid var(--ink);border-radius:60px;padding:10px 19px;font-weight:700}.button:hover,.pill:hover{background:#28574a}.hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:48px;padding:65px 0 80px}.eyebrow{font-size:.88rem;letter-spacing:.15em;font-weight:800;margin:0 0 15px}h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.01;letter-spacing:-.055em;margin:0}h1{font-size:clamp(3.6rem,8vw,7.2rem)}h1 em{color:#416f51}h2{font-size:clamp(2.5rem,5vw,4.4rem)}.intro,.sub{max-width:44ch;font-size:1.15rem;margin:24px 0}.scene{position:relative;min-height:480px;isolation:isolate;overflow:hidden;background:#bfd4ad;border-radius:38% 38% 22px 22px;border:1px solid #abc198}.map{position:absolute;inset:-60%;background:repeating-linear-gradient(0deg,transparent 0 85px,#f1f0da 86px 99px),repeating-linear-gradient(90deg,#d0dfba 0 103px,#f1f0da 104px 118px);transform:rotate(-27deg);z-index:-1}.map i{position:absolute;width:5%;height:4%;background:#a9c99b;border-radius:30%}.map i:nth-child(1){left:36%;top:36%}.map i:nth-child(2){left:43%;top:40%}.map i:nth-child(3){left:49%;top:53%}.map i:nth-child(4){left:58%;top:61%}.map i:nth-child(5){left:55%;top:45%}.map i:nth-child(6){left:58%;top:36%}.map i:nth-child(7){left:40%;top:56%}.pin{position:absolute;top:29%;left:44%;width:70px;height:70px;display:grid;place-items:center;background:var(--yellow);border:2px solid var(--ink);border-radius:50% 50% 50% 12%;transform:rotate(-45deg);font-size:2rem;box-shadow:-14px 14px 0 #214b3926}.mapnote{position:absolute;left:10%;bottom:14%;min-width:58%;background:var(--light);border:1px solid var(--ink);border-radius:16px;padding:16px 20px;box-shadow:6px 6px var(--ink)}.mapnote>*{display:block}.mapnote span{font-size:.81rem;font-weight:800;letter-spacing:.1em}.mapnote strong{font-family:Georgia,serif;font-size:1.45rem}.spot{position:absolute;width:40px;height:40px;border-radius:50%;background:#416f51;border:7px solid #e4efd6;top:40%;left:76%}.how{background:var(--mint);padding:62px 0}.features,.workspace{display:grid;gap:22px}.features{grid-template-columns:repeat(3,1fr);margin-top:32px}.features article{border-top:1px solid #809680;padding-top:17px}.features span{font-size:1.5rem}.features p{max-width:31ch;margin-bottom:0}h3{font-size:1.25rem;margin:8px 0}.demo{padding:74px 0}.workspace{grid-template-columns:1fr 1fr}.panel{border:1px solid var(--line);border-radius:20px;background:#fffef7;padding:24px;min-width:0}.lab{background:#e9efdb}form{display:grid;gap:7px;margin:16px 0}label,summary{font-weight:700}input,select{width:100%;padding:9px 11px;background:white;color:var(--ink);border:1px solid #819580;border-radius:8px}form button,.lab button{justify-self:start;margin-top:8px}details{border-top:1px solid var(--line);padding:13px 0}summary{padding:3px 0}.result{font-weight:650}ul{padding:0;list-style:none}li{border-top:1px solid var(--line);padding:10px 0;overflow-wrap:anywhere}li strong,li small{display:block}li button,#cancel{background:transparent;color:inherit;border:0;text-decoration:underline;padding:6px 10px 6px 0}.completed strong{text-decoration:line-through}footer{background:var(--mint)}footer p{font-size:.875rem}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #916016;outline-offset:3px}.index-link{color:var(--ink);font-size:.78rem;font-weight:800;letter-spacing:.1em;text-decoration:none;white-space:nowrap}.index-link:hover{text-decoration:underline;text-underline-offset:3px}.hub-links{display:flex;align-items:center;flex-wrap:wrap;gap:8px 18px;padding:14px 0 18px;border-top:1px solid var(--line)}.hub-links a{color:var(--ink);font-size:.82rem;text-decoration:none}.hub-links a:hover{text-decoration:underline;text-underline-offset:3px}.hub-links a[aria-current="page"]{font-weight:800;text-decoration:underline;text-underline-offset:3px}@media(max-width:720px){.hero,.workspace{grid-template-columns:1fr}.hero{gap:30px;padding:36px 0 42px}.scene{min-height:325px}.features{grid-template-columns:1fr}.bar{flex-wrap:wrap;padding:13px 0}.how,.demo{padding:42px 0}}@media(max-width:360px){nav{gap:10px}}
+</style></head>
+<body id="top"><header class="bar wrap"><a href="../" class="index-link" aria-label="Back to INDEX/01 project hub">01/ INDEX</a><a href="#top" class="brand"><span aria-hidden="true">✦</span> Bulb Project</a><nav aria-label="Bulb page sections"><a href="#how">How it works</a><a class="pill" href="#demo">Try Bulb</a></nav></header>
+<main><section class="hero wrap"><div><p class="eyebrow">BHOOL NA JAANA</p><h1>Good things<br>to <em>remember.</em></h1><p class="intro">Your friendly neighborhood reminder service. Keep track of what’s coming up, share the things that need doing, and get a nudge when you’re nearby.</p><a class="button" href="#demo">Try the interactive demo</a></div>
+<div class="scene" role="img" aria-label="An illustrated neighborhood map with a reminder to buy school books"><div class="map"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="pin" aria-hidden="true">✦</div><div class="mapnote"><span>NEARBY REMINDER</span><strong>Pick up school books</strong><small>From Alice · Within 5 km</small></div><div class="spot" aria-hidden="true"></div></div></section>
+<section class="how" id="how"><div class="wrap"><p class="eyebrow">HOW BULB WORKS</p><h2>A nudge at the right moment.</h2><div class="features"><article><span aria-hidden="true">◷</span><h3>See what’s coming up</h3><p>The original idea brings personal reminders, calendar connections, and nearby event suggestions together; this prototype does not connect to calendars.</p></article><article><span aria-hidden="true">✦</span><h3>Remember where it matters</h3><p>A future version could pin a task to a place or turn an email into a reminder by reading the date in its subject.</p></article><article><span aria-hidden="true">◎</span><h3>Share the to-do</h3><p>A future version could let you share errands, ask for help, or volunteer for a neighborhood task.</p></article></div></div></section>
+<section id="demo" class="wrap demo"><p class="eyebrow">INTERACTIVE PROTOTYPE</p><h2>Try it for yourself.</h2><p class="sub">Tasks are saved in this browser. Email and check-ins are simulated.</p>
+<div class="workspace"><section class="panel"><h3>Your to-dos</h3><form id="task-form"><label for="task-title">Task</label><input id="task-title" maxlength="100" required placeholder="e.g. Pick up the school books"><label for="person">Assign to <small>(optional)</small></label><input id="person" maxlength="40" placeholder="e.g. Bob"><button class="button" id="submit-task">Add task</button><button type="button" id="cancel" hidden>Cancel edit</button></form><ul id="tasks"></ul><details><summary>Archived tasks</summary><ul id="archived"></ul></details></section>
+<section class="panel lab"><h3>Try a reminder</h3><details open><summary>Nearby check-in</summary><p>Alice asks Bob to buy school books. Try checking in outside the radius, nearby, or at the bookshop itself.</p><label for="location">Bob’s check-in</label><select id="location"><option value="far">Across town · 8 km away</option><option value="near">Neighborhood café · 2 km away</option><option value="shop">School bookshop · task location</option></select><button id="checkin" class="button" type="button">Simulate check-in</button><p class="result" id="check-result" role="status">Choose a location to see what happens.</p></details><details><summary>Email reminder</summary><p>In the original concept, you email Bulb with the reminder time in the subject and the task in the message.</p><form id="email-form"><label for="subject">Subject</label><input id="subject" required maxlength="60" placeholder="e.g. Tomorrow evening"><label for="message">Message</label><input id="message" required maxlength="100" placeholder="e.g. Return the library books"><button class="button">Add demo reminder</button></form><p id="email-result" class="result" role="status"></p></details></section></div></section>
+</main><footer><div class="wrap"><div class="bar"><a href="#top" class="brand"><span aria-hidden="true">✦</span> Bulb Project</a><p>Bhool Na Jaana · Your friendly neighborhood reminder service</p></div><nav class="hub-links" aria-label="Project navigation"><a href="../#projects">Projects</a><a href="../signal/">Signal</a><a href="../forward/">Forward</a><a href="./" aria-current="page">Bulb</a><a href="../cv/">CV &amp; Portfolio</a><a href="../about/">About</a></nav></div></footer><script>const byId = (id) => document.getElementById(id);
+const storageKey = 'bulb-project-tasks-v1';
+const sample = { id: 'books', title: 'Pick up school books', person: 'Bob', note: 'From Alice · School bookshop' };
+let tasks = [{ ...sample }];
+let editing = null;
+try {
+  const saved = JSON.parse(localStorage.getItem(storageKey));
+  if (Array.isArray(saved)) tasks = saved;
+} catch {}
+
+function update() {
+  try { localStorage.setItem(storageKey, JSON.stringify(tasks)); } catch {}
+  render();
+}
+
+function render() {
+  for (const [id, archive] of [['tasks', false], ['archived', true]]) {
+    const list = byId(id);
+    list.replaceChildren();
+    const items = tasks.filter((task) => Boolean(task.archived) === archive);
+    if (!items.length) {
+      const empty = document.createElement('li');
+      empty.textContent = archive ? 'No archived tasks.' : 'No active tasks. Add one above.';
+      list.append(empty);
+    }
+    for (const task of items) {
+      const row = document.createElement('li');
+      if (task.done) row.className = 'completed';
+      const title = document.createElement('strong');
+      title.textContent = task.title;
+      const note = document.createElement('small');
+      note.textContent = [task.person && 'Assigned to ' + task.person, task.note, task.done && 'Done'].filter(Boolean).join(' · ');
+      row.append(title, note);
+      const action = (label, callback) => {
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.textContent = label;
+        button.setAttribute('aria-label', label + ' ' + task.title);
+        button.addEventListener('click', callback);
+        row.append(button);
+      };
+      if (!archive) {
+        action(task.done ? 'Reopen' : 'Mark done', () => { task.done = !task.done; update(); });
+        action('Edit', () => {
+          editing = task.id;
+          byId('task-title').value = task.title;
+          byId('person').value = task.person || '';
+          byId('submit-task').textContent = 'Save changes';
+          byId('cancel').hidden = false;
+          byId('task-title').focus();
+        });
+      }
+      action(archive ? 'Restore' : 'Archive', () => {
+        if (editing === task.id) resetForm();
+        task.archived = !archive;
+        update();
+      });
+      list.append(row);
+    }
+  }
+}
+
+function resetForm() {
+  editing = null;
+  byId('task-form').reset();
+  byId('submit-task').textContent = 'Add task';
+  byId('cancel').hidden = true;
+}
+
+byId('cancel').addEventListener('click', resetForm);
+byId('task-form').addEventListener('submit', (event) => {
+  event.preventDefault();
+  const title = byId('task-title').value.trim();
+  if (!title) return byId('task-title').focus();
+  const person = byId('person').value.trim();
+  const task = tasks.find((item) => item.id === editing);
+  if (task) Object.assign(task, { title, person });
+  else tasks.unshift({ id: crypto.randomUUID(), title, person });
+  resetForm();
+  update();
+});
+
+byId('email-form').addEventListener('submit', (event) => {
+  event.preventDefault();
+  const when = byId('subject').value.trim();
+  const title = byId('message').value.trim();
+  if (!when || !title) return byId(when ? 'message' : 'subject').focus();
+  tasks.unshift({ id: crypto.randomUUID(), title, note: 'Email reminder · ' + when });
+  event.target.reset();
+  byId('email-result').textContent = 'Added to your to-dos for ' + when + '.';
+  update();
+});
+
+byId('checkin').addEventListener('click', () => {
+  const location = byId('location').value;
+  const task = tasks.find((item) => item.id === sample.id);
+  if (location === 'shop' && task) {
+    task.done = true;
+    update();
+  }
+  byId('check-result').textContent = {
+    far: 'Bob is outside the 5 km radius. No reminder is sent.',
+    near: 'Demo notification to Bob: You’re near the bookshop. Remember to pick up the school books.',
+    shop: 'Bob checked in at the bookshop. The school books task is marked done.'
+  }[location];
+});
+
+render();
+</script></body></html>

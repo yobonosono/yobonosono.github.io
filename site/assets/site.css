@@ -176,6 +176,8 @@ a:focus-visible, button:focus-visible, select:focus-visible { outline: 2px solid
 .forward-art-lines { display: grid; grid-template-columns: repeat(4,1fr); align-items: end; gap: 7px; height: 64px; border-bottom: 1px solid #ccc; }
 .forward-art-lines i { display: block; height: var(--bar); background: var(--ink); }
 .forward-art-lines i:nth-child(1) { --bar: 22px; }.forward-art-lines i:nth-child(2) { --bar: 34px; }.forward-art-lines i:nth-child(3) { --bar: 45px; }.forward-art-lines i:nth-child(4) { --bar: 55px; }
+.bulb-art-center { display: grid; flex: 1; min-height: 64px; place-items: center; border-bottom: 1px solid #444; }
+.bulb-art-center span { display: grid; width: 44px; aspect-ratio: 1; place-items: center; border: 1px solid #888; border-radius: 50%; color: #fff; font-size: 20px; }
 .forward-page { min-height: 100vh; }
 .forward-wrap { width: min(980px, calc(100% - 48px)); margin: 0 auto; padding: 26px 0 55px; }
 .forward-header { display: flex; align-items: center; justify-content: space-between; padding-bottom: 19px; border-bottom: 1px solid var(--line); }

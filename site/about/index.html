@@ -15,7 +15,7 @@
     .about-lead { max-width: 610px; margin: 0; color: #61615f; font-size: 15px; line-height: 1.75; }
     .about-section { padding-top: 37px; }
     .about-section > h2 { margin: 0 0 18px; font-size: 22px; letter-spacing: -.05em; }
-    .about-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+    .about-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; }
     .about-item { min-height: 190px; padding: 19px; border: 1px solid #d4d4d1; background: var(--white); }
     .about-item .eyebrow { font-size: 9px; }
     .about-item h3 { margin: 25px 0 9px; font-size: 23px; letter-spacing: -.06em; }
@@ -42,6 +42,7 @@
         <a href="../#projects">Projects</a>
         <a href="../signal/">Signal</a>
         <a href="../forward/">Forward</a>
+        <a href="../bulb/">Bulb</a>
         <a href="../cv/">CV &amp; Portfolio</a>
         <a href="./" aria-current="page">About</a>
       </nav>
@@ -72,6 +73,11 @@
             <h3>CV & Portfolio</h3>
             <p>A simple page structure for experience, selected projects, skills, and contact details. It currently contains placeholders.</p>
           </article>
+          <article class="about-item">
+            <p class="eyebrow">04 / REMINDERS</p>
+            <h3>Bulb Project</h3>
+            <p>An interactive reminder prototype. Tasks stay in this browser; email reminders and nearby check-ins are simulated.</p>
+          </article>
         </div>
         <aside class="privacy-note">
           <span>NOTE—</span>
@@ -83,7 +89,7 @@
     <footer class="site-footer">
       <a class="wordmark footer-mark" href="../"><span class="wordmark-mark">01/</span><span>INDEX</span></a>
       <nav class="footer-nav" aria-label="Footer navigation">
-        <a href="../#projects">Projects</a><a href="../signal/">Signal</a><a href="../forward/">Forward</a><a href="../cv/">CV &amp; Portfolio</a><a href="./" aria-current="page">About</a>
+        <a href="../#projects">Projects</a><a href="../signal/">Signal</a><a href="../forward/">Forward</a><a href="../bulb/">Bulb</a><a href="../cv/">CV &amp; Portfolio</a><a href="./" aria-current="page">About</a>
       </nav>
       <span>EST. 2026</span>
     </footer>

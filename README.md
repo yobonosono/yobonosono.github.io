@@ -1,9 +1,11 @@
 # INDEX/01 — Project Hub
 
-A monochrome, mobile-friendly project index with two crypto projects:
+A monochrome, mobile-friendly project index with four projects:
 
 - **Signal** tracks news that could move crypto, scored by event type and independent outlet coverage.
 - **Forward** tracks positive crypto platform development, including open-source work, proposals, test clusters and shipped upgrades.
+- **CV & Portfolio** is a personal-work template with placeholders for experience, selected projects, skills, and contact details.
+- **Bulb Project** is an interactive reminder prototype. Tasks are saved in the browser; email reminders and nearby check-ins are simulated.
 
 ## Publish on GitHub Pages
 

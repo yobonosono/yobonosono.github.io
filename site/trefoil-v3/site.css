@@ -98,3 +98,16 @@ main{background-color:#f8f8f6;color:#202b38}
  .slide::before{background-image:var(--photo);background-position:66% top;background-size:auto min(82vw,420px);background-repeat:no-repeat}
  .slide{padding-top:min(58vw,325px);min-height:0}
 }
+
+/* Full-bleed photographic sections on the homepage */
+.home-feature.support{padding-block:0;border-bottom:0}
+.home-feature .section{padding-block:clamp(2.6rem,6vw,5.4rem)}
+.home-feature .story-copy p:not(.eyebrow){margin-top:.9rem;max-width:49ch}
+.home-feature .story-image{height:clamp(320px,54vw,690px);min-height:0;background:#e8edf3}
+.home-feature .story-image div{inset:-98px 0;background-size:cover;background-position:center}
+.home-feature .leaf-image div{background-position:center 48%}
+.home-feature .lab-image div{background-position:center 56%}
+@media(max-width:680px){
+ .home-feature .story-image{height:clamp(260px,82vw,450px)}
+}
+@media(prefers-reduced-motion:reduce){.home-feature .story-image div{inset:0}}

@@ -70,8 +70,12 @@ if (layers.length) {
     frame = null;
     for (const layer of layers) {
       const bounds = layer.parentElement.getBoundingClientRect();
-      const offset = Math.max(-32, Math.min(32, (innerHeight / 2 - bounds.top - bounds.height / 2) * 0.085));
-      layer.style.setProperty('--depth', motion.matches ? '0px' : offset + 'px');
+      const wide = layer.dataset.parallax === 'wide';
+      const travel = wide ? Math.min(96, bounds.height * 0.24) : 32;
+      const progress = (innerHeight - bounds.top) / (innerHeight + bounds.height);
+      const drift = wide ? (progress * 2 - 1) * travel : (innerHeight / 2 - bounds.top - bounds.height / 2) * 0.085;
+      const offset = Math.max(-travel, Math.min(travel, drift));
+      layer.style.setProperty('--depth', motion.matches ? '0px' : offset.toFixed(2) + 'px');
     }
   }
   function requestDraw() { if (frame == null) frame = requestAnimationFrame(draw); }

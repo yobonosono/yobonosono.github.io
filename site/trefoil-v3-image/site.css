@@ -146,11 +146,18 @@ main{background-color:#f8f8f6;color:#202b38}
 }
 @media(prefers-reduced-motion:reduce){.home-chapter .story-image div{inset:0}}
 
-/* Trefoil teal follows the photographic layer as it moves. */
+/* Blend Trefoil teal into the moving photographs while preserving their light and shadow. */
+.home-chapter .story-image [data-parallax="wide"]{isolation:isolate}
 .home-chapter .story-image [data-parallax="wide"]::after{
   content:"";
   position:absolute;
   inset:0;
   pointer-events:none;
-  background:linear-gradient(112deg,rgb(12 117 109 / 9%),rgb(12 117 109 / 24%));
+  background:rgb(13 126 115 / 36%);
+}
+@supports(mix-blend-mode:color){
+  .home-chapter .story-image [data-parallax="wide"]::after{
+    background:linear-gradient(112deg,rgb(25 121 114 / 66%),rgb(15 126 115 / 86%));
+    mix-blend-mode:color;
+  }
 }

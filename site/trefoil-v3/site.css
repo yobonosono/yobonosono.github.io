@@ -111,3 +111,13 @@ main{background-color:#f8f8f6;color:#202b38}
  .home-feature .story-image{height:clamp(260px,82vw,450px)}
 }
 @media(prefers-reduced-motion:reduce){.home-feature .story-image div{inset:0}}
+
+/* Viewport-height homepage chapters, with room for text and cards to grow */
+.home-chapter{min-height:100vh;min-height:100svh}
+.home-chapter.home-feature{display:grid;grid-template-rows:auto minmax(42svh,1fr)}
+.home-chapter.home-feature .section{padding-block:clamp(2.25rem,5svh,4rem)}
+.home-chapter.home-feature .story-image{height:auto;min-height:0}
+.home-chapter.portfolio-section{display:grid;align-items:center}
+.home-chapter.home-contact{align-items:center;align-content:center}
+.site-header nav a,.button,.menu,.controls button,.product-card h3 a,.product-link,.foot a,.foot a strong{font-weight:400}
+@media(max-width:680px){.home-chapter.home-feature{grid-template-rows:auto minmax(34svh,1fr)}}

@@ -141,3 +141,12 @@ main{background-color:#f8f8f6;color:#202b38}
  .home-chapter .story-copy{max-width:none}
  .home-chapter.home-contact{padding-inline:1rem}
 }
+
+/* Trefoil teal follows the photographic layer as it moves. */
+.home-chapter .story-image [data-parallax="wide"]::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  background:linear-gradient(112deg,rgb(12 117 109 / 9%),rgb(12 117 109 / 24%));
+}
